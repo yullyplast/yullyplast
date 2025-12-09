@@ -1,0 +1,272 @@
+/* =========================================
+   ESTILO PREMIUM — CATÁLOGO YULLY PLAST 2025
+   Dorado / Negro / Blanco
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  padding-top: 95px;
+}
+
+/* =========================================
+   HEADER PREMIUM
+========================================= */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 26px;
+
+  background: linear-gradient(90deg, #000, #6e5500, #d4af37);
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.brand h1 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #fff6d1;
+  text-shadow: 0px 0px 8px rgba(255,225,120,0.4);
+}
+
+.tagline {
+  font-size: 12px;
+  font-weight: 300;
+  margin-top: -2px;
+}
+
+/* =========================================
+   BUSCADOR
+========================================= */
+
+#search {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d4af37;
+  width: 200px;
+  font-size: 14px;
+  outline: none;
+  background: #fffaf0;
+}
+
+/* =========================================
+   MENÚ SUPERIOR (CATEGORÍAS)
+========================================= */
+
+.main-nav {
+  display: flex;
+  gap: 16px;
+}
+
+.main-nav button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  text-transform: uppercase;
+  padding-bottom: 2px;
+}
+
+.main-nav button:hover {
+  border-bottom: 2px solid #d4af37;
+}
+
+/* =========================================
+   BOTÓN CARRITO
+========================================= */
+
+.btn-cart {
+  background: #000;
+  color: #d4af37;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #d4af37;
+  cursor: pointer;
+}
+
+.btn-cart:hover {
+  background: #2a2a2a;
+}
+
+/* =========================================
+   GRID DE PRODUCTOS
+========================================= */
+
+.products-grid {
+  padding: 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+/* =========================================
+   TARJETA PREMIUM
+========================================= */
+
+.product-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  border: 2px solid #d4af37;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+  transition: transform 0.15s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #d4af37;
+}
+
+/* =========================================
+   TEXTOS DE PRODUCTO
+========================================= */
+
+.product-name {
+  font-size: 18px;
+  margin-top: 12px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+
+.product-code {
+  font-size: 13px;
+  color: #666;
+}
+
+.product-desc {
+  margin: 6px 0 4px;
+  font-size: 14px;
+}
+
+/* =========================================
+   PRECIOS
+========================================= */
+
+.price-row {
+  font-size: 16px;
+  font-weight: 700;
+  color: #b08900;
+  margin: 12px 0 8px;
+}
+
+/* =========================================
+   TIPOS DE UNIDAD
+========================================= */
+
+.units-row {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.units-row label {
+  margin-right: 14px;
+  color: #333;
+}
+
+/* =========================================
+   CANTIDAD
+========================================= */
+
+.product-qty {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid #d4af37;
+  border-radius: 4px;
+}
+
+/* =========================================
+   BOTÓN AÑADIR AL CARRITO
+========================================= */
+
+.btn-add {
+  width: 100%;
+  padding: 10px;
+  background: #000;
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.btn-add:hover {
+  background: #2a2a2a;
+}
+
+/* =========================================
+   MODAL CARRITO
+========================================= */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.50);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-inner {
+  background: white;
+  width: 95%;
+  max-width: 480px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #d4af37;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+.btn-primary {
+  background: #000;
+  color: #d4af37;
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #d4af37;
+  border-radius: 6px;
+}
+
+.btn-primary:hover {
+  background: #222;
+}
+
+.btn-secondary {
+  background: #ccc;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 10px;
+}
